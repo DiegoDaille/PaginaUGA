@@ -508,6 +508,9 @@ padding: 28px var(--gutter);
 
 .result-actions{ display:flex; gap: 8px; margin-top: 12px; }
 .result-actions .btn{ padding: 11px; font-size: 13px; }
+/* =========================================================
+   Mapa de ficha  
+    ========================================================= */
 
 /* =========================================================
    Ficha de negocio
