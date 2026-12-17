@@ -3,10 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Farmacia Bienestar — Una Gran Avenida</title>
+<title>Ficha de negocio — Una Gran Avenida</title>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="css/ficha.css">
 </head>
-<body>
+<body class="page-ficha">
 <div class="app-shell">
 
   <div class="desktop-topbar">
@@ -17,68 +18,72 @@
       <a href="servicios.html">Servicios UGA</a>
       <a href="registro-negocio.html">Registra tu negocio</a>
     </nav>
-    <a href="registro-negocio.html" class="btn btn-gold">Registra tu negocio</a>
+    <a href="explora.html" class="btn btn-outline-light" style="color:var(--paper); border-color:var(--paper);">Volver a resultados</a>
   </div>
 
-  <!-- Barra superior móvil -->
-  <div class="brand-bar">
+  <div class="brand-bar" style="background:var(--black);">
     <div class="brand-mark">UGA</div>
-    <span class="brand-name">UNA GRAN AVENIDA</span>
+    <span class="brand-name" style="margin:0 auto; font-size:16px;">Ficha</span>
     <span class="spacer"></span>
   </div>
 
-  <div class="brand-bar">
-    <div class="brand-mark">UGA</div>
-    <span class="brand-name">UNA GRAN AVENIDA</span>
-    <span class="spacer"></span>
-  </div>
-
-  <main class="view">
+  <main class="view" style="background:var(--cream);">
 
     <div class="ficha-layout">
+      <!-- COLUMNA IZQUIERDA: Información principal del negocio -->
       <div>
         <section class="ficha-hero">
-          <div class="ficha-tags"><span>Casera</span><span>Farmacia</span></div>
-          <div class="addr">DIRECCIÓN XXX XXX XXXX</div>
-          <h1>Farmacia Bienestar</h1>
-          <div class="verified">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
+          <div class="result-top">
+            <span class="status-dot" id="f-dot"></span>
+            <span class="status-text" id="f-estado">Abierto</span>
+          </div>
+          <div class="ficha-tags"><span id="f-categoria"></span></div>
+          <div class="addr" id="f-dir"></div>
+          <h1 class="ficha-name" id="f-nombre"></h1>
+          <div class="verified" id="f-verificado">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg>
             Negocio verificado
           </div>
 
           <div class="ficha-actions">
-            <span class="btn btn-gold">Llamar</span>
-            <span class="btn btn-gold">WhatsApp</span>
-            <span class="btn btn-outline-light">Visitar web</span>
-            <span class="btn btn-outline-light">Cómo llegar</span>
+            <a class="btn btn-gold" id="f-llamar" href="#">Llamar</a>
+            <a class="btn btn-gold" id="f-whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn-outline-light" id="f-web" href="#" target="_blank" rel="noopener">Visitar web</a>
+            <a class="btn btn-outline-light" id="f-como-llegar" href="#" target="_blank" rel="noopener">Cómo llegar</a>
           </div>
 
           <div class="social-row">
             <span>Redes sociales</span>
-            <span class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
-            <span class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
-            <span class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+            <a href="#" class="social-icon" aria-label="Red social 1">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Red social 2">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Red social 3">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a>
           </div>
 
           <div class="visits-pill">
             <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg>
-            1.111 visitas
+            <span id="f-visitas">1.111 visitas</span>
           </div>
 
-          <div class="tag-list">
+          <div class="tag-list" id="f-etiquetas">
             <span class="tag-ficha">Etiquetas</span>
             <br>
-            <span class="tag-ficha" style="border-color:var(--paper); color:var(--paper);">Reservas</span>
             <span class="tag-ficha" style="border-color:var(--paper); color:var(--paper);">Reservas</span>
             <span class="tag-ficha" style="border-color:var(--paper); color:var(--paper);">Delivery</span>
           </div>
         </section>
 
-        <section class="section-tight">
-          <p style="font-size:13.5px; color:var(--gray);">Descripción del negocio: farmacia de barrio con atención cercana, despacho a domicilio y horario extendido todos los días de la semana.</p>
+        <section class="section-tight section-block">
+          <h2 style="font-size:16px; margin-bottom:8px;">Sobre el negocio</h2>
+          <p id="f-desc" style="font-size:13.5px; color:var(--gray);"></p>
         </section>
 
-        <section class="section-tight">
+        <section class="section-tight section-block">
           <h2 style="font-size:16px; margin-bottom:12px;">Conoce al dueño</h2>
           <div class="video-placeholder">
             <div class="play-btn">
@@ -87,36 +92,31 @@
           </div>
         </section>
 
-        <section class="section-tight">
+        <section class="section-tight section-block">
           <h2 style="font-size:16px; margin-bottom:12px;">Ubicación</h2>
-          <div class="map-placeholder">Mapa</div>
-          <span class="btn btn-gold" style="margin-bottom:10px;">Cómo llegar</span>
-          <p style="font-size:12.5px; color:var(--gray);">Farmacia Bienestar — Gran Av. José Miguel Carrera 8766<br>+56 9 xxxx xxxx</p>
+          <div class="map-box">
+            <iframe id="mapa" title="Mapa de ubicación" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <a class="btn btn-gold" id="f-como-llegar-mapa" href="#" target="_blank" rel="noopener" style="margin-top:10px; margin-bottom:10px;">Cómo llegar</a>
+          <p id="f-direccion-detalle" style="font-size:12.5px; color:var(--gray);"></p>
         </section>
 
-        <section class="section-tight" style="background-color: var(--cream);">
+        <section class="section-tight section-block" style="background-color: var(--cream);">
           <h2 style="font-size:16px; margin-bottom:12px;">Horario</h2>
-          <table class="hours-table">
-            <tr><td>Lunes</td><td>9:00 – 22:00</td></tr>
-            <tr><td>Martes</td><td>9:00 – 22:00</td></tr>
-            <tr><td>Miércoles</td><td>9:00 – 22:00</td></tr>
-            <tr class="today"><td>Jueves</td><td>9:00 – 22:00</td></tr>
-            <tr><td>Viernes</td><td>9:00 – 22:00</td></tr>
-            <tr><td>Sábado</td><td>9:00 – 22:00</td></tr>
-            <tr><td>Domingo</td><td>Cerrado</td></tr>
-          </table>
+          <table class="hours-table"><tbody id="f-horario"></tbody></table>
         </section>
       </div>
 
+      <!-- COLUMNA DERECHA: Reseñas y contacto UGA -->
       <div>
-        <section class="section-tight" style="padding-top:0;">
+        <section class="section-tight section-block" style="padding-top:0;">
           <h2 style="font-size:16px; margin-bottom:12px; margin-top:12px;">Comentarios</h2>
 
           <div class="rating-block">
             <div style="text-align:center;">
               <div class="rating-score">4.1 <span style="font-size:15px; color:var(--gray);">/5</span></div>
               <div class="stars">★★★★☆</div>
-              <div class="rating-count"><b>5</b>reseñas</div>
+              <div class="rating-count"><b>5</b> reseñas</div>
             </div>
             <div class="rating-bars">
               <div class="rating-bar-row"><span class="num-star">5</span><div class="bar-track"><div class="bar-fill" style="width:78%;"></div></div><span class="num-left">2</span></div>
@@ -147,7 +147,7 @@
           <a href="resena.html" class="btn btn-gold" style="margin-top:8px;">Deja una reseña</a>
         </section>
 
-        <section class="section-tight">
+        <section class="section-tight section-block">
           <div class="contact-uga">
             <h2 style="font-size:16px; margin-bottom:8px;">Contacta con UGA</h2>
             <p>¿Es este tu negocio? Llena un formulario para poder reclamar esta ficha a tu nombre o solicitar su eliminación.</p>
@@ -192,5 +192,6 @@
   </nav>
 
 </div>
-</body>
-</html>
+
+<script src="mock-negocio.js"></script>
+<script src="Ficha.js"></script>
