@@ -127,7 +127,9 @@
       .join("");
 
     /* ---- Mapa de Google por dirección ---- */
-    const consulta = encodeURIComponent(d.Direccion_Negocio + ", " + d.Comuna + ", Chile");
+   const consulta = encodeURIComponent(`${d.Direccion_Negocio}, ${d.Comuna}, Chile`);
+   $("mapa").src = `https://google.com{consulta}&output=embed`;
+   $("f-como-llegar").href = `https://google.com{consulta}`;
     const urlMaps = "https://www.google.com/maps/dir/?api=1&destination=" + consulta;
     $("mapa").src = "https://maps.google.com/maps?q=" + consulta + "&output=embed";
     $("f-como-llegar").href = urlMaps;
